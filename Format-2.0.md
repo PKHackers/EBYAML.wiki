@@ -12,7 +12,9 @@ The root node should be a simple map. The following keys are currently recognize
 - Script Tables: Describes bytestream-to-script mappings.
   - Should be a mapping. Each key represents the name of the character set, while the value will be a mapping containing a Lengths map and a Replacements(optional) map.
     - These mappings are recursive. For each byte read, simply follow the key in the current level of the mapping until it terminates to determine the length. If the byte is not defined as a key, then the "default" key will be used.
+
 #Document 2+
+
 Documents 2 and beyond describe data for the game. Document 2 will always be for the main CPU. All following documents will be for other CPUs on the platform.
 Currently-defined secondary documents are:
 - SNES
