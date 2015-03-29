@@ -73,5 +73,4 @@ MUSIC_DATASET_TABLE: !array
         Values:
           255: None
         Size: 1
-  Offset: 0xC4F70A
-```
+  Offset: 0xC4F70A```
