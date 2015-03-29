@@ -52,7 +52,7 @@ These definitions may contain the following keys (tag-specific keys are in paren
 - Entries (!struct): Sub-entries for this definition, Name->Data Block Definition mapping
 - Item Type (!array): Data Block Definition to use for this array
 
-Example:{% raw %}
+Example:```
 MUSIC_DATASET_TABLE: !array
   Size: 573
   Description: Music Dataset Table
@@ -73,4 +73,4 @@ MUSIC_DATASET_TABLE: !array
         Values:
           255: None
         Size: 1
-  Offset: 0xC4F70A{% endraw %}
+  Offset: 0xC4F70A```
